@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Apex Dental Agency - Social Media Marketing for Dentists</title>
+
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Inter font (fixed weights) -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+    .fade-in-on-load { opacity: 0; transform: translateY(20px); transition: opacity 0.8s ease-out, transform 0.8s ease-out; }
+    .fade-in-on-load.loaded { opacity: 1; transform: translateY(0); }
+    .scroll-animate { opacity: 0; transform: translateY(40px); transition: opacity 0.8s ease-out, transform 0.8s ease-out; }
+    .scroll-animate.visible { opacity: 1; transform: translateY(0); }
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+  <!-- Header -->
+  <header class="bg-white shadow-sm sticky top-0 z-50">
+    <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+      <div>
+        <h1 class="text-2xl font-bold text-blue-600" data-lang="agencyName">Apex Dental Agency</h1>
+      </div>
+
+      <div class="flex items-center space-x-4">
+        <a href="#contact" class="hidden md:inline-block bg-blue-600 text-white font-semibold px-5 py-2 rounded-lg hover:bg-blue-700 transition-colors" data-lang="navCTA">Book a Free Consultation</a>
+
+        <!-- Language Switcher -->
+        <div class="relative inline-flex items-center cursor-pointer bg-gray-200 rounded-full p-1" aria-label="Language toggle">
+          <input type="checkbox" id="language-toggle" class="sr-only peer" aria-hidden="true">
+          <div id="lang-en" class="px-3 py-1 text-sm font-medium text-white bg-blue-600 rounded-full transition-all duration-300" aria-hidden="true">EN</div>
+          <div id="lang-fr" class="px-3 py-1 text-sm font-medium text-gray-600 rounded-full transition-all duration-300" aria-hidden="true">FR</div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Main -->
+  <main>
+    <!-- Hero -->
+    <section id="hero" class="bg-white">
+      <div class="container mx-auto px-6 py-24 md:py-32 text-center">
+        <h2 class="text-4xl md:text-6xl font-bold text-gray-900 leading-tight max-w-4xl mx-auto fade-in-on-load" data-lang="heroHeadline">
+          We deliver 10+ patients per month or your money back.
+        </h2>
+        <p class="mt-6 text-lg md:text-xl text-gray-600 max-w-2xl mx-auto fade-in-on-load" style="transition-delay:200ms;" data-lang="heroSubheadline">
+          Book your free consultation today.
+        </p>
+        <a href="https://calendly.com/apex-dental-agency1/30min" target="_blank" rel="noopener" class="mt-10 inline-block bg-blue-600 text-white font-bold text-lg px-8 py-4 rounded-lg hover:bg-blue-700 transition-transform transform hover:scale-105 fade-in-on-load" style="transition-delay:400ms;" data-lang="heroCTA">
+          Book a Free Consultation
+        </a>
+      </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section id="features" class="py-20 md:py-28 bg-gray-50">
+      <div class="container mx-auto px-6">
+        <div class="text-center mb-16">
+          <h3 class="text-3xl md:text-4xl font-bold text-gray-900 scroll-animate" data-lang="whyChooseUsTitle">Why You Should Choose Us</h3>
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+          <!-- Card 1 -->
+          <div class="bg-white p-8 rounded-xl shadow-md text-center scroll-animate">
+            <div class="bg-blue-100 text-blue-600 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-6" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+            </div>
+            <h4 class="text-xl font-semibold mb-2" data-lang="feature1Title">Our Guarantee</h4>
+            <p class="text-gray-600" data-lang="feature1Desc">We deliver 10+ patients per month or your money back.</p>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="bg-white p-8 rounded-xl shadow-md text-center scroll-animate" style="transition-delay:150ms;">
+            <div class="bg-blue-100 text-blue-600 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-6" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 17v-2m3 2v-4m3 4v-6m2 10H7a2 2 0 01-2-2V7a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+            </div>
+            <h4 class="text-xl font-semibold mb-2" data-lang="feature2Title">Proven System</h4>
+            <p class="text-gray-600" data-lang="feature2Desc">Our strategies are tested and proven to attract high-value patients for dental practices.</p>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="bg-white p-8 rounded-xl shadow-md text-center scroll-animate" style="transition-delay:300ms;">
+            <div class="bg-blue-100 text-blue-600 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-6" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"/></svg>
+            </div>
+            <h4 class="text-xl font-semibold mb-2" data-lang="feature3Title">Positive ROI</h4>
+            <p class="text-gray-600" data-lang="feature3Desc">We focus on campaigns that give measurable ROI and make your marketing budget work harder.</p>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="bg-white p-8 rounded-xl shadow-md text-center scroll-animate" style="transition-delay:450ms;">
+            <div class="bg-blue-100 text-blue-600 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-6" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"/></svg>
+            </div>
+            <h4 class="text-xl font-semibold mb-2" data-lang="feature4Title">Patient Growth</h4>
+            <p class="text-gray-600" data-lang="feature4Desc">Our primary objective is to consistently fill your schedule with new patients.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lead Capture Form -->
+    <section id="contact" class="py-20 md:py-28 bg-white">
+      <div class="container mx-auto px-6">
+        <div class="max-w-3xl mx-auto">
+          <div class="text-center mb-12 scroll-animate">
+            <h3 class="text-3xl md:text-4xl font-bold text-gray-900" data-lang="formTitle">Ready to Grow Your Practice?</h3>
+            <p class="mt-4 text-lg text-gray-600" data-lang="formSubtitle">Fill out the form below to book your free, no-obligation consultation.</p>
+          </div>
+
+          <form id="contact-form" action="https://formspree.io/f/xwpnplqv" method="POST" class="scroll-animate" aria-label="Contact form">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+              <!-- Name -->
+              <div>
+                <label for="name" class="sr-only" data-lang="formNameLabel">Your Name</label>
+                <input type="text" name="name" id="name" placeholder="Your Name" aria-label="Your name" class="w-full px-4 py-3 bg-gray-100 rounded-lg border-gray-300 focus:border-blue-500 focus:ring-2 focus:ring-blue-200 transition" required data-lang-placeholder="formNamePlaceholder">
+              </div>
+
+              <!-- Clinic -->
+              <div>
+                <label for="clinic" class="sr-only" data-lang="formClinicLabel">Your Clinic / Office</label>
+                <input type="text" name="clinic" id="clinic" placeholder="Your Clinic / Office" aria-label="Clinic or office name" class="w-full px-4 py-3 bg-gray-100 rounded-lg border-gray-300 focus:border-blue-500 focus:ring-2 focus:ring-blue-200 transition" required data-lang-placeholder="formClinicPlaceholder">
+              </div>
+
+              <!-- Email -->
+              <div>
+                <label for="email" class="sr-only" data-lang="formEmailLabel">Email</label>
+                <input type="email" name="email" id="email" placeholder="Email" aria-label="Email" class="w-full px-4 py-3 bg-gray-100 rounded-lg border-gray-300 focus:border-blue-500 focus:ring-2 focus:ring-blue-200 transition" required data-lang-placeholder="formEmailPlaceholder">
+              </div>
+
+              <!-- Phone -->
+              <div>
+                <label for="phone" class="sr-only" data-lang="formPhoneLabel">Phone Number</label>
+                <input type="tel" name="phone" id="phone" placeholder="Phone Number" aria-label="Phone number" class="w-full px-4 py-3 bg-gray-100 rounded-lg border-gray-300 focus:border-blue-500 focus:ring-2 focus:ring-blue-200 transition" required data-lang-placeholder="formPhonePlaceholder">
+              </div>
+
+              <!-- Message -->
+              <div class="md:col-span-2">
+                <label for="message" class="sr-only" data-lang="formMessageLabel">Message</label>
+                <textarea name="message" id="message" placeholder="Your Message (Optional)" aria-label="Message" rows="4" class="w-full px-4 py-3 bg-gray-100 rounded-lg border-gray-300 focus:border-blue-500 focus:ring-2 focus:ring-blue-200 transition" data-lang-placeholder="formMessagePlaceholder"></textarea>
+              </div>
+            </div>
+
+            <div class="text-center mt-8">
+              <button type="submit" class="bg-blue-600 text-white font-bold text-lg px-8 py-4 rounded-lg hover:bg-blue-700 transition-transform transform hover:scale-105" data-lang="formSubmitButton">Book a Free Consultation</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-gray-800 text-white">
+    <div class="container mx-auto px-6 py-12 text-center">
+      <h4 class="text-2xl font-bold mb-4" data-lang="footerTitle">Get More Patients. Guaranteed.</h4>
+      <a href="https://calendly.com/apex-dental-agency1/30min" target="_blank" rel="noopener" class="mb-8 inline-block bg-blue-600 text-white font-semibold px-6 py-3 rounded-lg hover:bg-blue-700 transition-colors" data-lang="footerCTA">Book Your Free Consultation</a>
+      <p class="text-gray-400 text-sm" data-lang="footerCopyright">&copy; 2025 Apex Dental Agency. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      // central Calendly URL
+      const CALENDLY_URL = 'https://calendly.com/apex-dental-agency1/30min';
+
+      // translations
+      const translations = {
+        en: {
+          agencyName: "Apex Dental Agency",
+          navCTA: "Book a Free Consultation",
+          heroHeadline: "We deliver 10+ patients per month or your money back.",
+          heroSubheadline: "Book your free consultation today.",
+          heroCTA: "Book a Free Consultation",
+          whyChooseUsTitle: "Why You Should Choose Us",
+          feature1Title: "Our Guarantee",
+          feature1Desc: "We deliver 10+ patients per month or your money back.",
+          feature2Title: "Proven System",
+          feature2Desc: "Our strategies are tested and proven to attract high-value patients for dental practices.",
+          feature3Title: "Positive ROI",
+          feature3Desc: "We focus on campaigns that provide a significant return on your investment.",
+          feature4Title: "Patient Growth",
+          feature4Desc: "Our primary goal is to fill your schedule with new patients, ensuring sustainable growth.",
+          formTitle: "Ready to Grow Your Practice?",
+          formSubtitle: "Fill out the form below to book your free, no-obligation consultation.",
+          formNamePlaceholder: "Your Name",
+          formClinicPlaceholder: "Your Clinic / Office",
+          formEmailPlaceholder: "Email",
+          formPhonePlaceholder: "Phone Number",
+          formMessagePlaceholder: "Your Message (Optional)",
+          formSubmitButton: "Book a Free Consultation",
+          footerTitle: "Get More Patients. Guaranteed.",
+          footerCTA: "Book Your Free Consultation",
+          footerCopyright: "&copy; 2025 Apex Dental Agency. All Rights Reserved."
+        },
+        fr: {
+          agencyName: "Agence Dentaire Apex",
+          navCTA: "Réservez une Consultation Gratuite",
+          heroHeadline: "Nous apportons 10+ patients par mois ou votre argent est remboursé.",
+          heroSubheadline: "Réservez votre consultation gratuite dès aujourd'hui.",
+          heroCTA: "Réservez une Consultation Gratuite",
+          whyChooseUsTitle: "Pourquoi Nous Choisir",
+          feature1Title: "Notre Garantie",
+          feature1Desc: "Nous apportons 10+ patients par mois ou votre argent est remboursé.",
+          feature2Title: "Système Éprouvé",
+          feature2Desc: "Nos stratégies sont testées et conçues pour attirer des patients de grande valeur pour les cabinets dentaires.",
+          feature3Title: "ROI Positif",
+          feature3Desc: "Nous mettons l'accent sur des campagnes avec un retour sur investissement mesurable.",
+          feature4Title: "Croissance des Patients",
+          feature4Desc: "Notre priorité est de remplir votre planning avec de nouveaux patients.",
+          formTitle: "Prêt à Développer Votre Cabinet ?",
+          formSubtitle: "Remplissez le formulaire ci-dessous pour réserver votre consultation gratuite et sans engagement.",
+          formNamePlaceholder: "Votre Nom",
+          formClinicPlaceholder: "Nom du Cabinet / Clinique",
+          formEmailPlaceholder: "Courriel",
+          formPhonePlaceholder: "Numéro de Téléphone",
+          formMessagePlaceholder: "Votre Message (Optionnel)",
+          formSubmitButton: "Réservez une Consultation Gratuite",
+          footerTitle: "Obtenez Plus de Patients. Garanti.",
+          footerCTA: "Réservez Votre Consultation Gratuite",
+          footerCopyright: "&copy; 2025 Agence Dentaire Apex. Tous Droits Réservés."
+        }
+      };
+
+      const langEnDiv = document.getElementById('lang-en');
+      const langFrDiv = document.getElementById('lang-fr');
+
+      function setLanguage(lang) {
+        const langData = translations[lang] || translations.en;
+        document.documentElement.lang = lang;
+        document.querySelectorAll('[data-lang]').forEach(el => {
+          const key = el.getAttribute('data-lang');
+          if (langData[key] !== undefined) el.innerHTML = langData[key];
+        });
+        document.querySelectorAll('[data-lang-placeholder]').forEach(el => {
+          const key = el.getAttribute('data-lang-placeholder');
+          if (langData[key] !== undefined) el.placeholder = langData[key];
+        });
+        if (lang === 'fr') {
+          langFrDiv.classList.add('bg-blue-600','text-white'); langFrDiv.classList.remove('text-gray-600');
+          langEnDiv.classList.remove('bg-blue-600','text-white'); langEnDiv.classList.add('text-gray-600');
+        } else {
+          langEnDiv.classList.add('bg-blue-600','text-white'); langEnDiv.classList.remove('text-gray-600');
+          langFrDiv.classList.remove('bg-blue-600','text-white'); langFrDiv.classList.add('text-gray-600');
+        }
+        localStorage.setItem('language', lang);
+      }
+
+      // click toggles language
+      langEnDiv.parentElement.addEventListener('click', () => {
+        const current = localStorage.getItem('language') || 'en';
+        setLanguage(current === 'en' ? 'fr' : 'en');
+      });
+
+      // initial language
+      setLanguage(localStorage.getItem('language') || 'en');
+
+      // Animations: fade-in on load for hero elements (slight stagger)
+      document.querySelectorAll('.fade-in-on-load').forEach((el, i) => setTimeout(() => el.classList.add('loaded'), 80 * (i + 1)));
+
+      // Scroll animations via IntersectionObserver
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12 });
+
+      document.querySelectorAll('.scroll-animate').forEach(el => observer.observe(el));
+
+      // FORM SUBMIT: send to Formspree then redirect to Calendly
+      const form = document.getElementById('contact-form');
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        const formData = new FormData(this);
+
+        fetch(this.action, {
+          method: 'POST',
+          body: formData,
+          headers: { 'Accept': 'application/json' }
+        }).then(response => {
+          if (response.ok) {
+            // success: redirect to Calendly
+            window.location.href = CALENDLY_URL;
+          } else {
+            // show helpful error from Formspree
+            response.json().then(data => {
+              if (data && data.errors) {
+                alert(data.errors.map(err => err.message).join(', '));
+              } else {
+                alert('An error occurred. Please try again.');
+              }
+            }).catch(() => {
+              alert('An error occurred. Please try again.');
+            });
+          }
+        }).catch(() => {
+          // network error fallback: still redirect to Calendly
+          window.location.href = CALENDLY_URL;
+        });
+      });
+    });
+  </script>
+</body>
+</html>
